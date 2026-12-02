@@ -1,0 +1,37 @@
+plot,test,group1,group2,n1,n2,statistic,p_value,p_adj_bh
+total_reads_by_group,Kruskal-Wallis,all,,119,,54.67985417696491,1.337890376451218e-12,
+total_reads_by_group,Mann-Whitney U,Patient,NC,85,22.0,1870.0,5.873138625682106e-13,1.7619415877046317e-12
+total_reads_by_group,Mann-Whitney U,Patient,PC,85,12.0,381.0,0.15915221727672024,0.15915221727672024
+total_reads_by_group,Mann-Whitney U,NC,PC,22,12.0,0.0,2.1484858518402176e-06,3.2227287777603266e-06
+total_reads_by_diagnosis,Kruskal-Wallis,all,,85,,8.046511627907023,0.04506016742503664,
+total_reads_by_diagnosis,Mann-Whitney U,Healthy,IPF,15,20.0,228.0,0.009785073204469958,0.046435807328515724
+total_reads_by_diagnosis,Mann-Whitney U,Healthy,COPD,15,30.0,261.0,0.3926953463978705,0.5890430195968058
+total_reads_by_diagnosis,Mann-Whitney U,Healthy,CF,15,20.0,161.0,0.7263386976487618,0.7263386976487618
+total_reads_by_diagnosis,Mann-Whitney U,IPF,COPD,20,30.0,213.0,0.08672077274063922,0.17344154548127844
+total_reads_by_diagnosis,Mann-Whitney U,IPF,CF,20,20.0,110.0,0.015478602442838574,0.046435807328515724
+total_reads_by_diagnosis,Mann-Whitney U,COPD,CF,30,20.0,270.0,0.5590944729661527,0.6709133675593831
+host_reads_by_diagnosis,Kruskal-Wallis,all,,85,,7.986922024623766,0.046282762656704016,
+host_reads_by_diagnosis,Mann-Whitney U,Healthy,IPF,15,20.0,228.0,0.009785073204469958,0.05000639647282638
+host_reads_by_diagnosis,Mann-Whitney U,Healthy,COPD,15,30.0,261.0,0.3926953463978705,0.5890430195968058
+host_reads_by_diagnosis,Mann-Whitney U,Healthy,CF,15,20.0,161.0,0.7263386976487618,0.7263386976487618
+host_reads_by_diagnosis,Mann-Whitney U,IPF,COPD,20,30.0,213.0,0.08672077274063922,0.17344154548127844
+host_reads_by_diagnosis,Mann-Whitney U,IPF,CF,20,20.0,111.0,0.01666879882427546,0.05000639647282638
+host_reads_by_diagnosis,Mann-Whitney U,COPD,CF,30,20.0,270.0,0.5590944729661527,0.6709133675593831
+mass_by_years_since_collection,Kruskal-Wallis,all,,79,,4.245652826328478,0.2361307327028002,
+mass_by_years_since_collection,Mann-Whitney U,0-3,3-6,29,20.0,296.0,0.8782858966350151,0.8782858966350151
+mass_by_years_since_collection,Mann-Whitney U,0-3,6-9,29,19.0,293.0,0.6136606403121052,0.8782858966350151
+mass_by_years_since_collection,Mann-Whitney U,0-3,9-12,29,11.0,114.0,0.09269399344479182,0.23263168081601793
+mass_by_years_since_collection,Mann-Whitney U,3-6,6-9,20,19.0,195.0,0.8501301773408502,0.8782858966350151
+mass_by_years_since_collection,Mann-Whitney U,3-6,9-12,20,11.0,79.0,0.11631584040800896,0.23263168081601793
+mass_by_years_since_collection,Mann-Whitney U,6-9,9-12,19,11.0,74.0,0.09721373154016873,0.23263168081601793
+mass_by_biopsy_site,Kruskal-Wallis,all,,70,,10.964878252237057,0.02696158299509302,
+mass_by_biopsy_site,Mann-Whitney U,RUL,RML,19,1.0,9.5,1.0,1.0
+mass_by_biopsy_site,Mann-Whitney U,RUL,RLL,19,39.0,247.0,0.0052528945855396325,0.052528945855396324
+mass_by_biopsy_site,Mann-Whitney U,RUL,LUL,19,7.0,66.5,1.0,1.0
+mass_by_biopsy_site,Mann-Whitney U,RUL,LLL,19,4.0,28.5,0.038947455742025426,0.1947372787101271
+mass_by_biopsy_site,Mann-Whitney U,RML,RLL,1,39.0,13.0,0.5322823174383733,0.9967444573396352
+mass_by_biopsy_site,Mann-Whitney U,RML,LUL,1,7.0,3.5,1.0,1.0
+mass_by_biopsy_site,Mann-Whitney U,RML,LLL,1,4.0,1.5,1.0,1.0
+mass_by_biopsy_site,Mann-Whitney U,RLL,LUL,39,7.0,182.0,0.08318523338594291,0.2772841112864764
+mass_by_biopsy_site,Mann-Whitney U,RLL,LLL,39,4.0,89.0,0.5980466744037811,0.9967444573396352
+mass_by_biopsy_site,Mann-Whitney U,LUL,LLL,7,4.0,10.5,0.25683925795785656,0.6420981448946413

@@ -1,0 +1,1 @@
+results/fasta/2126.fasta	results/fasta/2123.fasta	99.1585	1993	2223

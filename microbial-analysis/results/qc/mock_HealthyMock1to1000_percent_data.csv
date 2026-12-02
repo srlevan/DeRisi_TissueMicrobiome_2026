@@ -1,0 +1,48 @@
+control_type,Batch,species,speciesmass_pg_corrected,percent
+HealthyMock1to1000,Batch 1,Bacillus subtilis,6.34004327771767,5.408280959741927
+HealthyMock1to1000,Batch 1,Cryptococcus neoformans,0.1462758385057798,0.12477845932715455
+HealthyMock1to1000,Batch 1,Enterococcus faecalis,9.817564489493764,8.37472944170209
+HealthyMock1to1000,Batch 1,Escherichia coli,19.268357896162495,16.43659018883265
+HealthyMock1to1000,Batch 1,Limosilactobacillus fermentum,48.36266428474149,41.25506167013359
+HealthyMock1to1000,Batch 1,Other,0.1299043334662035,0.11081298699370176
+HealthyMock1to1000,Batch 1,Pseudomonas aeruginosa,28.3440578554752,24.178482970351805
+HealthyMock1to1000,Batch 1,Saccharomyces cerevisiae,3.44549000626388,2.9391247317425395
+HealthyMock1to1000,Batch 1,Staphylococcus aureus,1.3740797585864015,1.1721385911745428
+HealthyMock1to1000,Batch 2,Bacillus subtilis,0.988301573621884,7.205244831644881
+HealthyMock1to1000,Batch 2,Enterococcus faecalis,1.4052475342334578,10.245002945923805
+HealthyMock1to1000,Batch 2,Escherichia coli,1.8367620242252916,13.390973398443876
+HealthyMock1to1000,Batch 2,Limosilactobacillus fermentum,5.092157336715526,37.124539018825324
+HealthyMock1to1000,Batch 2,Other,0.0231478595137781,0.16876022418345596
+HealthyMock1to1000,Batch 2,Pseudomonas aeruginosa,3.884180790960452,28.31774664354578
+HealthyMock1to1000,Batch 2,Saccharomyces cerevisiae,0.3535063359826359,2.5772494633982093
+HealthyMock1to1000,Batch 2,Salmonella enterica,0.0518505309565099,0.378017985768553
+HealthyMock1to1000,Batch 2,Staphylococcus aureus,0.0812650490096354,0.5924654882660988
+HealthyMock1to1000,Batch 3,Bacillus subtilis,1.058165548098434,7.013160969049807
+HealthyMock1to1000,Batch 3,Escherichia coli,0.8839371547570523,5.858434499190885
+HealthyMock1to1000,Batch 3,Limosilactobacillus fermentum,6.319623644172155,41.884313810857144
+HealthyMock1to1000,Batch 3,Listeria monocytogenes,0.7936241610738255,5.259870726787355
+HealthyMock1to1000,Batch 3,Pseudomonas aeruginosa,3.9759507829977623,26.35124805971198
+HealthyMock1to1000,Batch 3,Saccharomyces cerevisiae,0.5089485458612976,3.3731376753886493
+HealthyMock1to1000,Batch 3,Salmonella enterica,1.270635964869511,8.421342549573207
+HealthyMock1to1000,Batch 3,Staphylococcus aureus,0.2773968251948754,1.8384917094409714
+HealthyMock1to1000,Batch 4,Enterococcus faecalis,0.710330879915125,8.752458168406852
+HealthyMock1to1000,Batch 4,Escherichia coli,1.160699239054419,14.301745599373813
+HealthyMock1to1000,Batch 4,Limosilactobacillus fermentum,3.254201977102741,40.09718214635673
+HealthyMock1to1000,Batch 4,Listeria monocytogenes,0.3083349910483389,3.799200045096089
+HealthyMock1to1000,Batch 4,Other,0.0605438337302666,0.7460007541027288
+HealthyMock1to1000,Batch 4,Pseudomonas aeruginosa,2.346081161726676,28.907622923775488
+HealthyMock1to1000,Batch 4,Saccharomyces cerevisiae,0.2755951196870234,3.3957903628883055
+HealthyMock1to1000,Batch 5,Bacillus spizizenii,1.7297171070189483,8.449835199252837
+HealthyMock1to1000,Batch 5,Enterococcus faecalis,1.3610888710968776,6.649050648592397
+HealthyMock1to1000,Batch 5,Escherichia coli,0.2835208037791782,1.3850265212573356
+HealthyMock1to1000,Batch 5,Limosilactobacillus fermentum,7.300543950887325,35.66386260480241
+HealthyMock1to1000,Batch 5,Pseudomonas aeruginosa,6.248331998932479,30.523705551013624
+HealthyMock1to1000,Batch 5,Saccharomyces cerevisiae,0.8656925540432346,4.228991772817959
+HealthyMock1to1000,Batch 5,Salmonella enterica,2.6815288850221877,13.099527702263442
+HealthyMock1to1000,Batch 6,Bacillus spizizenii,1.7199029317760328,4.108537178133518
+HealthyMock1to1000,Batch 6,Escherichia coli,5.606737669502354,13.393482700448002
+HealthyMock1to1000,Batch 6,Limosilactobacillus fermentum,13.641349012830052,32.58671669408235
+HealthyMock1to1000,Batch 6,Listeria monocytogenes,1.6567691275697431,3.9577219332808964
+HealthyMock1to1000,Batch 6,Pseudomonas aeruginosa,15.193544568519908,36.294631269063636
+HealthyMock1to1000,Batch 6,Saccharomyces cerevisiae,2.7596377697983665,6.592275741800124
+HealthyMock1to1000,Batch 6,Staphylococcus aureus,1.2837448974290575,3.0666344831914665

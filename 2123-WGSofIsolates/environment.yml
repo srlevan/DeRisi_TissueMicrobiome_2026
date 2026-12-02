@@ -1,0 +1,16 @@
+name: wgs-assembly
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - pandas>=1.4
+  - matplotlib
+  - jinja2          # pandas table styling in the notebook
+  - tabulate        # DataFrame.to_markdown
+  - jupyter
+  - hifiasm=0.25.0
+  - minimap2>=2.28   # quast 5.3.0 requires >=2.28; only used for read-depth mapping
+  - samtools>=1.13
+  - quast=5.3.0
+  - busco=5.8.3

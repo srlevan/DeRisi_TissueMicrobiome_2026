@@ -1,0 +1,1 @@
+results/fasta/2122.fasta	results/fasta/2123.fasta	99.2936	1964	2122

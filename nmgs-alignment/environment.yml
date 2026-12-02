@@ -1,0 +1,13 @@
+# Versions used to produce the published results (Linux x86_64, November 2026).
+name: nmgs-wgs-align
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.14.7
+  - bowtie2=2.5.5
+  - samtools=1.24
+  - pandas=3.1.1
+  - matplotlib-base=3.11.2
+  - jupyterlab=4.6.5
+  - ipykernel=7.4.0

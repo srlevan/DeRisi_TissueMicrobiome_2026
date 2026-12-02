@@ -1,0 +1,29 @@
+Diagnosis,genus_bucket,n_samples,n_total,percent
+Healthy,None detected,12,15,80.0
+Healthy,Other,0,15,0.0
+Healthy,Pseudomonas,1,15,6.666666666666667
+Healthy,Klebsiella,0,15,0.0
+Healthy,Haemophilus,1,15,6.666666666666667
+Healthy,Staphylococcus,0,15,0.0
+Healthy,Streptococcus,1,15,6.666666666666667
+IPF,None detected,20,20,100.0
+IPF,Other,0,20,0.0
+IPF,Pseudomonas,0,20,0.0
+IPF,Klebsiella,0,20,0.0
+IPF,Haemophilus,0,20,0.0
+IPF,Staphylococcus,0,20,0.0
+IPF,Streptococcus,0,20,0.0
+COPD,None detected,27,30,90.0
+COPD,Other,0,30,0.0
+COPD,Pseudomonas,2,30,6.666666666666667
+COPD,Klebsiella,1,30,3.3333333333333335
+COPD,Haemophilus,0,30,0.0
+COPD,Staphylococcus,0,30,0.0
+COPD,Streptococcus,0,30,0.0
+CF,None detected,12,20,60.0
+CF,Other,0,20,0.0
+CF,Pseudomonas,7,20,35.0
+CF,Klebsiella,0,20,0.0
+CF,Haemophilus,0,20,0.0
+CF,Staphylococcus,1,20,5.0
+CF,Streptococcus,0,20,0.0

@@ -1,0 +1,15 @@
+reads/
+results/*
+!results/assembly_summary.csv
+!results/read_summary.csv
+!results/WGS_assembly_statistics.md
+!results/read_length_histogram.png
+!results/assemblies/
+older_versions/
+.ipynb_checkpoints/
+*.fastq
+*.fastq.gz
+*.bam
+*.bai
+*.sam
+busco_*.log

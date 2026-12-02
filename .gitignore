@@ -1,0 +1,15 @@
+# Manuscript drafts, figure layouts and working files kept in Box only
+*.docx
+*.afdesign
+*~lock~
+~$*
+/*.pdf
+/*.fasta
+/*.tar.gz
+/output/
+.DS_Store
+.ipynb_checkpoints/
+
+# IDE settings
+.idea/
+**/.DS_Store

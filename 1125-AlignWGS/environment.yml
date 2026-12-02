@@ -1,0 +1,11 @@
+name: wgs-alignment-stats
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.8
+  - pandas>=1.4
+  - jinja2          # pandas table styling in the notebook
+  - jupyter
+  - fastani=1.32
+  - mummer=3.23     # nucmer/dnadiff report "version 3.1"

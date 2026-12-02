@@ -1,0 +1,130 @@
+2122_-_De_Novo_Assembly_Annotated	JMP	6219	6377	159
+2122_-_De_Novo_Assembly_Annotated	JMP	48210	82246	34037
+2122_-_De_Novo_Assembly_Annotated	GAP	124391	124347	-43	-1	-42
+2122_-_De_Novo_Assembly_Annotated	GAP	144690	147777	3088	3307	-219
+2122_-_De_Novo_Assembly_Annotated	GAP	255703	255743	41	6627	-6586
+2122_-_De_Novo_Assembly_Annotated	GAP	264429	264887	459	-14	473
+2122_-_De_Novo_Assembly_Annotated	GAP	281504	281544	41	-7	48
+2122_-_De_Novo_Assembly_Annotated	GAP	283922	283907	-14	-320	306
+2122_-_De_Novo_Assembly_Annotated	GAP	305512	305597	86	591	-505
+2122_-_De_Novo_Assembly_Annotated	GAP	310439	310668	230	224	6
+2122_-_De_Novo_Assembly_Annotated	BRK	313581	313862	282
+2122_-_De_Novo_Assembly_Annotated	DUP	313863	317101	3239
+2122_-_De_Novo_Assembly_Annotated	INV	317102	318119	1018
+2122_-_De_Novo_Assembly_Annotated	JMP	357974	357963	-10
+2122_-_De_Novo_Assembly_Annotated	GAP	540078	540033	-44	-165	121
+2122_-_De_Novo_Assembly_Annotated	GAP	569593	569541	-51	-3	-48
+2122_-_De_Novo_Assembly_Annotated	GAP	574924	577482	2559	8031	-5472
+2122_-_De_Novo_Assembly_Annotated	GAP	605586	605584	-1	43794	-43795
+2122_-_De_Novo_Assembly_Annotated	GAP	618183	618309	127	-1	128
+2122_-_De_Novo_Assembly_Annotated	GAP	674046	674045	0	2991	-2991
+2122_-_De_Novo_Assembly_Annotated	JMP	730877	725122	-5754
+2122_-_De_Novo_Assembly_Annotated	GAP	846530	846629	100	-1	101
+2122_-_De_Novo_Assembly_Annotated	GAP	928360	934927	6568	1997	4571
+2122_-_De_Novo_Assembly_Annotated	GAP	943514	943594	81	3142	-3061
+2122_-_De_Novo_Assembly_Annotated	GAP	951139	951128	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	980355	980354	0	2845	-2845
+2122_-_De_Novo_Assembly_Annotated	GAP	1090746	1090735	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	1140273	1140517	245	-142	387
+2122_-_De_Novo_Assembly_Annotated	GAP	1226524	1227531	1008	310	698
+2122_-_De_Novo_Assembly_Annotated	GAP	1227632	1227612	-19	3975	-3994
+2122_-_De_Novo_Assembly_Annotated	GAP	1284988	1284977	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	JMP	1287727	1287718	-8
+2122_-_De_Novo_Assembly_Annotated	GAP	1458632	1458619	-12	15945	-15957
+2122_-_De_Novo_Assembly_Annotated	GAP	1459519	1459507	-11	1634	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	1463772	1463765	-6	35363	-35369
+2122_-_De_Novo_Assembly_Annotated	DUP	1506704	1507603	900
+2122_-_De_Novo_Assembly_Annotated	BRK	1507604	1508488	885
+2122_-_De_Novo_Assembly_Annotated	GAP	1508622	1508723	102	1	101
+2122_-_De_Novo_Assembly_Annotated	INV	1521026	1521236	211
+2122_-_De_Novo_Assembly_Annotated	GAP	1587028	1587173	146	16632	-16486
+2122_-_De_Novo_Assembly_Annotated	GAP	1619756	1619441	-314	-84	-230
+2122_-_De_Novo_Assembly_Annotated	INV	1718222	1719477	1256
+2122_-_De_Novo_Assembly_Annotated	INV	1720653	1721329	677
+2122_-_De_Novo_Assembly_Annotated	GAP	1955637	1955626	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	2065635	2065628	-6	25582	-25588
+2122_-_De_Novo_Assembly_Annotated	GAP	2117187	2117176	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	2320476	2327347	6872	2001	4871
+2122_-_De_Novo_Assembly_Annotated	GAP	2368799	2368788	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	2391381	2391378	-2	31257	-31259
+2122_-_De_Novo_Assembly_Annotated	INV	2403305	2403980	676
+2122_-_De_Novo_Assembly_Annotated	INV	2405219	2442424	37206
+2122_-_De_Novo_Assembly_Annotated	JMP	2442687	2444291	1605
+2122_-_De_Novo_Assembly_Annotated	BRK	2445529	2448454	2926
+2122_-_De_Novo_Assembly_Annotated	DUP	2448455	2449395	941
+2122_-_De_Novo_Assembly_Annotated	JMP	2449396	2449390	-5
+2122_-_De_Novo_Assembly_Annotated	GAP	2486822	2486811	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	2538141	2539642	1502	138	1364
+2122_-_De_Novo_Assembly_Annotated	JMP	2590762	2590659	-102
+2122_-_De_Novo_Assembly_Annotated	JMP	2646901	2646811	-89
+2122_-_De_Novo_Assembly_Annotated	GAP	2668366	2668477	112	-4	116
+2122_-_De_Novo_Assembly_Annotated	JMP	2761323	2761328	6
+2122_-_De_Novo_Assembly_Annotated	JMP	2802767	2802082	-684
+2122_-_De_Novo_Assembly_Annotated	JMP	2803905	2804495	591
+2122_-_De_Novo_Assembly_Annotated	JMP	2805357	2806419	1063
+2122_-_De_Novo_Assembly_Annotated	JMP	2807305	2806633	-671
+2122_-_De_Novo_Assembly_Annotated	GAP	2808664	2808886	223	-2	225
+2122_-_De_Novo_Assembly_Annotated	GAP	2810360	2810349	-10	1636	-1646
+2122_-_De_Novo_Assembly_Annotated	GAP	2843839	2844436	598	1290	-692
+2122_-_De_Novo_Assembly_Annotated	GAP	2859482	2860965	1484	482	1002
+2122_-_De_Novo_Assembly_Annotated	GAP	2862724	2862813	90	-139	229
+2122_-_De_Novo_Assembly_Annotated	GAP	2880450	2880596	147	147	0
+2122_-_De_Novo_Assembly_Annotated	GAP	2880899	2915503	34605	13984	20621
+2122_-_De_Novo_Assembly_Annotated	GAP	2917545	2919596	2052	2065	-13
+2122_-_De_Novo_Assembly_Annotated	GAP	2926314	2926436	123	123	0
+2122_-_De_Novo_Assembly_Annotated	GAP	2927030	2927295	266	251	15
+2122_-_De_Novo_Assembly_Annotated	GAP	2943302	2945222	1921	1113	808
+2122_-_De_Novo_Assembly_Annotated	GAP	3009873	3009851	-21	-285	264
+2122_-_De_Novo_Assembly_Annotated	INV	3078735	3078724	-10
+2122_-_De_Novo_Assembly_Annotated	GAP	3112918	3112914	-3	1312	-1315
+2122_-_De_Novo_Assembly_Annotated	BRK	3115249	3152361	37113
+2122_-_De_Novo_Assembly_Annotated	DUP	3152362	3155257	2896
+2122_-_De_Novo_Assembly_Annotated	BRK	3155258	3156559	1302
+2122_-_De_Novo_Assembly_Annotated	DUP	3156560	3157470	911
+2122_-_De_Novo_Assembly_Annotated	JMP	3157471	3278430	120960
+2122_-_De_Novo_Assembly_Annotated	GAP	3308354	3308653	300	-11	311
+2122_-_De_Novo_Assembly_Annotated	GAP	3308820	3310696	1877	-3	1880
+2122_-_De_Novo_Assembly_Annotated	GAP	3337586	3337468	-117	133	-250
+2122_-_De_Novo_Assembly_Annotated	GAP	3359113	3360785	1673	180	1493
+2122_-_De_Novo_Assembly_Annotated	GAP	3367622	3367657	36	797	-761
+2122_-_De_Novo_Assembly_Annotated	GAP	3374882	3374876	-5	42	-47
+2122_-_De_Novo_Assembly_Annotated	GAP	3465680	3468468	2789	4541	-1752
+2122_-_De_Novo_Assembly_Annotated	GAP	3547565	3546826	-738	-480	-258
+2122_-_De_Novo_Assembly_Annotated	JMP	3636891	3637075	185
+2122_-_De_Novo_Assembly_Annotated	GAP	3638619	3639892	1274	358	916
+2122_-_De_Novo_Assembly_Annotated	JMP	3640876	3677383	36508
+2122_-_De_Novo_Assembly_Annotated	GAP	3742623	3742726	104	-141	245
+2122_-_De_Novo_Assembly_Annotated	GAP	3974739	3974746	8	4306	-4298
+2122_-_De_Novo_Assembly_Annotated	GAP	3978006	3979650	1645	3533	-1888
+2122_-_De_Novo_Assembly_Annotated	GAP	4064755	4064887	133	0	133
+2122_-_De_Novo_Assembly_Annotated	GAP	4069757	4069746	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	4151240	4193877	42638	11732	30906
+2122_-_De_Novo_Assembly_Annotated	GAP	4225126	4225293	168	-8	176
+2122_-_De_Novo_Assembly_Annotated	JMP	4346743	4348689	1947
+2122_-_De_Novo_Assembly_Annotated	GAP	4349320	4350434	1115	2569	-1454
+2122_-_De_Novo_Assembly_Annotated	GAP	4406578	4410341	3764	3837	-73
+2122_-_De_Novo_Assembly_Annotated	GAP	4410916	4419060	8145	11588	-3443
+2122_-_De_Novo_Assembly_Annotated	GAP	4519802	4519785	-16	1629	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	4629166	4629153	-12	1633	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	4678054	4707447	29394	-52	29446
+2122_-_De_Novo_Assembly_Annotated	JMP	4712889	4718349	5461
+2122_-_De_Novo_Assembly_Annotated	GAP	4816772	4855365	38594	54878	-16284
+2122_-_De_Novo_Assembly_Annotated	INV	4876643	4876632	-10
+2122_-_De_Novo_Assembly_Annotated	GAP	4944732	4944681	-50	172	-222
+2122_-_De_Novo_Assembly_Annotated	GAP	5095833	5095937	105	-9	114
+2122_-_De_Novo_Assembly_Annotated	GAP	5140005	5141793	1789	1750	39
+2122_-_De_Novo_Assembly_Annotated	GAP	5157659	5157648	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	GAP	5171746	5171551	-194	-32	-162
+2122_-_De_Novo_Assembly_Annotated	GAP	5204499	5204488	-10	1635	-1645
+2122_-_De_Novo_Assembly_Annotated	DUP	5274575	5276881	2307
+2122_-_De_Novo_Assembly_Annotated	JMP	5276882	5276728	-153
+2122_-_De_Novo_Assembly_Annotated	GAP	5329543	5329531	-11	20306	-20317
+2122_-_De_Novo_Assembly_Annotated	JMP	5329833	5332657	2825
+2122_-_De_Novo_Assembly_Annotated	JMP	5332797	5341457	8661
+2122_-_De_Novo_Assembly_Annotated	JMP	5369196	5363441	-5754
+2122_-_De_Novo_Assembly_Annotated	GAP	5383518	5383570	53	-158	211
+2122_-_De_Novo_Assembly_Annotated	GAP	5460667	5460770	104	1	103
+2122_-_De_Novo_Assembly_Annotated	GAP	5460931	5461648	718	-23	741
+2122_-_De_Novo_Assembly_Annotated	GAP	5825947	5826805	859	-19	878
+2122_-_De_Novo_Assembly_Annotated	GAP	5928321	5929665	1345	-52	1397
+2122_-_De_Novo_Assembly_Annotated	GAP	6029797	6029785	-11	1634	-1645

@@ -1,0 +1,86 @@
+sample_id,Diagnosis,dominant_genus,dominant_genus_mass_pg,genus_bucket
+S001,CF,None detected,0.0,None detected
+S002,COPD,None detected,0.0,None detected
+S003,COPD,None detected,0.0,None detected
+S004,CF,Pseudomonas,2.9043682078134827,Pseudomonas
+S005,CF,Pseudomonas,0.0887057486196817,Pseudomonas
+S006,CF,None detected,0.0,None detected
+S007,CF,None detected,0.0,None detected
+S008,COPD,None detected,0.0,None detected
+S009,COPD,None detected,0.0,None detected
+S010,COPD,Pseudomonas,0.8242495269831408,Pseudomonas
+S011,COPD,Pseudomonas,0.1414511694624855,Pseudomonas
+S012,Healthy,None detected,0.0,None detected
+S013,IPF,None detected,0.0,None detected
+S014,IPF,None detected,0.0,None detected
+S015,IPF,None detected,0.0,None detected
+S016,COPD,None detected,0.0,None detected
+S017,CF,None detected,0.0,None detected
+S018,Healthy,Pseudomonas,0.12535113420122618,Pseudomonas
+S019,COPD,None detected,0.0,None detected
+S020,CF,None detected,0.0,None detected
+S021,COPD,None detected,0.0,None detected
+S022,COPD,Klebsiella,0.0343339219148518,Klebsiella
+S023,COPD,None detected,0.0,None detected
+S024,COPD,None detected,0.0,None detected
+S025,IPF,None detected,0.0,None detected
+S026,COPD,None detected,0.0,None detected
+S027,COPD,None detected,0.0,None detected
+S028,IPF,None detected,0.0,None detected
+S029,COPD,None detected,0.0,None detected
+S030,CF,Pseudomonas,0.7469802924348379,Pseudomonas
+S031,Healthy,None detected,0.0,None detected
+S032,COPD,None detected,0.0,None detected
+S033,COPD,None detected,0.0,None detected
+S034,COPD,None detected,0.0,None detected
+S035,Healthy,None detected,0.0,None detected
+S036,COPD,None detected,0.0,None detected
+S037,CF,None detected,0.0,None detected
+S038,Healthy,None detected,0.0,None detected
+S039,COPD,None detected,0.0,None detected
+S040,IPF,None detected,0.0,None detected
+S041,COPD,None detected,0.0,None detected
+S042,Healthy,None detected,0.0,None detected
+S043,CF,None detected,0.0,None detected
+S044,Healthy,None detected,0.0,None detected
+S045,IPF,None detected,0.0,None detected
+S046,IPF,None detected,0.0,None detected
+S047,IPF,None detected,0.0,None detected
+S048,CF,None detected,0.0,None detected
+S049,CF,None detected,0.0,None detected
+S050,COPD,None detected,0.0,None detected
+S051,IPF,None detected,0.0,None detected
+S052,COPD,None detected,0.0,None detected
+S053,Healthy,None detected,0.0,None detected
+S054,CF,None detected,0.0,None detected
+S055,COPD,None detected,0.0,None detected
+S056,IPF,None detected,0.0,None detected
+S057,CF,Pseudomonas,0.3872079860039106,Pseudomonas
+S058,Healthy,None detected,0.0,None detected
+S059,Healthy,Haemophilus,1.16920198887412,Haemophilus
+S060,COPD,None detected,0.0,None detected
+S061,IPF,None detected,0.0,None detected
+S062,IPF,None detected,0.0,None detected
+S063,IPF,None detected,0.0,None detected
+S064,CF,Pseudomonas,0.6923880357183849,Pseudomonas
+S065,IPF,None detected,0.0,None detected
+S066,COPD,None detected,0.0,None detected
+S067,Healthy,None detected,0.0,None detected
+S068,CF,Staphylococcus,0.2283310252477252,Staphylococcus
+S069,CF,None detected,0.0,None detected
+S070,IPF,None detected,0.0,None detected
+S071,CF,Pseudomonas,0.239827354807223,Pseudomonas
+S072,CF,None detected,0.0,None detected
+S073,COPD,None detected,0.0,None detected
+S074,COPD,None detected,0.0,None detected
+S075,Healthy,Streptococcus,0.1382930684127342,Streptococcus
+S076,IPF,None detected,0.0,None detected
+S077,Healthy,None detected,0.0,None detected
+S079,COPD,None detected,0.0,None detected
+S080,IPF,None detected,0.0,None detected
+S081,IPF,None detected,0.0,None detected
+S082,Healthy,None detected,0.0,None detected
+S083,CF,Pseudomonas,4.753157764385371,Pseudomonas
+S084,IPF,None detected,0.0,None detected
+S085,COPD,None detected,0.0,None detected
+S086,Healthy,None detected,0.0,None detected

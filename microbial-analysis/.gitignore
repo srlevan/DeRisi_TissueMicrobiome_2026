@@ -1,0 +1,4 @@
+.ipynb_checkpoints/
+
+# Full per-patient metadata (age, gender, exact collection timing): private, never commit
+data/sample_metadata_full.csv

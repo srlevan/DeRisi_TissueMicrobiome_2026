@@ -1,0 +1,1276 @@
+name,sample_id,speciesmass_pg_corrected,Diagnosis,Kingdom
+Haemophilus influenzae,S053,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S053,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S053,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S053,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S053,0.0,Healthy,Bacteria
+Staphylococcus hominis,S053,0.0,Healthy,Bacteria
+Streptococcus anginosus,S053,0.0,Healthy,Bacteria
+Haemophilus influenzae,S042,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S042,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S042,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S042,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S042,0.0,Healthy,Bacteria
+Staphylococcus hominis,S042,0.0,Healthy,Bacteria
+Streptococcus anginosus,S042,0.0,Healthy,Bacteria
+Haemophilus influenzae,S075,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S075,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S075,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S075,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S075,0.0,Healthy,Bacteria
+Staphylococcus hominis,S075,0.0,Healthy,Bacteria
+Streptococcus anginosus,S075,0.1382930684127342,Healthy,Bacteria
+Haemophilus influenzae,S044,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S044,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S044,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S044,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S044,0.0,Healthy,Bacteria
+Staphylococcus hominis,S044,0.0,Healthy,Bacteria
+Streptococcus anginosus,S044,0.0,Healthy,Bacteria
+Haemophilus influenzae,S038,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S038,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S038,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S038,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S038,0.0,Healthy,Bacteria
+Staphylococcus hominis,S038,0.0,Healthy,Bacteria
+Streptococcus anginosus,S038,0.0,Healthy,Bacteria
+Haemophilus influenzae,S018,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S018,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S018,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S018,0.0747576041320566,Healthy,Bacteria
+Pseudomonas synxantha,S018,0.0505935300691696,Healthy,Bacteria
+Staphylococcus hominis,S018,0.0,Healthy,Bacteria
+Streptococcus anginosus,S018,0.0,Healthy,Bacteria
+Haemophilus influenzae,S031,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S031,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S031,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S031,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S031,0.0,Healthy,Bacteria
+Staphylococcus hominis,S031,0.0,Healthy,Bacteria
+Streptococcus anginosus,S031,0.0,Healthy,Bacteria
+Haemophilus influenzae,S035,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S035,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S035,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S035,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S035,0.0,Healthy,Bacteria
+Staphylococcus hominis,S035,0.0,Healthy,Bacteria
+Streptococcus anginosus,S035,0.0,Healthy,Bacteria
+Haemophilus influenzae,S058,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S058,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S058,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S058,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S058,0.0,Healthy,Bacteria
+Staphylococcus hominis,S058,0.0,Healthy,Bacteria
+Streptococcus anginosus,S058,0.0,Healthy,Bacteria
+Haemophilus influenzae,S012,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S012,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S012,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S012,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S012,0.0,Healthy,Bacteria
+Staphylococcus hominis,S012,0.0,Healthy,Bacteria
+Streptococcus anginosus,S012,0.0,Healthy,Bacteria
+Haemophilus influenzae,S082,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S082,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S082,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S082,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S082,0.0,Healthy,Bacteria
+Staphylococcus hominis,S082,0.0,Healthy,Bacteria
+Streptococcus anginosus,S082,0.0,Healthy,Bacteria
+Haemophilus influenzae,S059,1.16920198887412,Healthy,Bacteria
+Klebsiella pneumoniae,S059,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S059,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S059,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S059,0.0,Healthy,Bacteria
+Staphylococcus hominis,S059,0.0,Healthy,Bacteria
+Streptococcus anginosus,S059,0.0,Healthy,Bacteria
+Haemophilus influenzae,S086,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S086,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S086,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S086,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S086,0.0,Healthy,Bacteria
+Staphylococcus hominis,S086,0.0,Healthy,Bacteria
+Streptococcus anginosus,S086,0.0,Healthy,Bacteria
+Haemophilus influenzae,S077,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S077,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S077,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S077,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S077,0.0,Healthy,Bacteria
+Staphylococcus hominis,S077,0.0,Healthy,Bacteria
+Streptococcus anginosus,S077,0.0,Healthy,Bacteria
+Haemophilus influenzae,S067,0.0,Healthy,Bacteria
+Klebsiella pneumoniae,S067,0.0,Healthy,Bacteria
+Pseudomonas aeruginosa,S067,0.0,Healthy,Bacteria
+Pseudomonas fluorescens,S067,0.0,Healthy,Bacteria
+Pseudomonas synxantha,S067,0.0,Healthy,Bacteria
+Staphylococcus hominis,S067,0.0,Healthy,Bacteria
+Streptococcus anginosus,S067,0.0,Healthy,Bacteria
+Cytomegalovirus humanbeta5,S053,0.0,Healthy,Viruses
+Hepacivirus hominis,S053,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S053,0.0,Healthy,Viruses
+Human coronavirus 229E,S053,0.0,Healthy,Viruses
+Rhinovirus A,S053,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S042,0.0,Healthy,Viruses
+Hepacivirus hominis,S042,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S042,0.0,Healthy,Viruses
+Human coronavirus 229E,S042,0.0,Healthy,Viruses
+Rhinovirus A,S042,0.0508561301916932,Healthy,Viruses
+Cytomegalovirus humanbeta5,S075,0.0,Healthy,Viruses
+Hepacivirus hominis,S075,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S075,0.0,Healthy,Viruses
+Human coronavirus 229E,S075,0.0,Healthy,Viruses
+Rhinovirus A,S075,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S044,0.0,Healthy,Viruses
+Hepacivirus hominis,S044,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S044,0.0,Healthy,Viruses
+Human coronavirus 229E,S044,0.0,Healthy,Viruses
+Rhinovirus A,S044,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S038,0.0,Healthy,Viruses
+Hepacivirus hominis,S038,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S038,0.0,Healthy,Viruses
+Human coronavirus 229E,S038,0.0,Healthy,Viruses
+Rhinovirus A,S038,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S018,0.0,Healthy,Viruses
+Hepacivirus hominis,S018,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S018,0.0,Healthy,Viruses
+Human coronavirus 229E,S018,0.0,Healthy,Viruses
+Rhinovirus A,S018,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S031,0.0,Healthy,Viruses
+Hepacivirus hominis,S031,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S031,0.0,Healthy,Viruses
+Human coronavirus 229E,S031,0.0,Healthy,Viruses
+Rhinovirus A,S031,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S035,0.2614828224999048,Healthy,Viruses
+Hepacivirus hominis,S035,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S035,0.0,Healthy,Viruses
+Human coronavirus 229E,S035,0.0,Healthy,Viruses
+Rhinovirus A,S035,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S058,0.0,Healthy,Viruses
+Hepacivirus hominis,S058,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S058,0.0,Healthy,Viruses
+Human coronavirus 229E,S058,0.0,Healthy,Viruses
+Rhinovirus A,S058,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S012,0.0,Healthy,Viruses
+Hepacivirus hominis,S012,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S012,0.0,Healthy,Viruses
+Human coronavirus 229E,S012,0.0639652505057717,Healthy,Viruses
+Rhinovirus A,S012,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S082,0.0,Healthy,Viruses
+Hepacivirus hominis,S082,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S082,0.0,Healthy,Viruses
+Human coronavirus 229E,S082,0.0,Healthy,Viruses
+Rhinovirus A,S082,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S059,0.0,Healthy,Viruses
+Hepacivirus hominis,S059,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S059,0.0,Healthy,Viruses
+Human coronavirus 229E,S059,0.0,Healthy,Viruses
+Rhinovirus A,S059,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S086,0.0,Healthy,Viruses
+Hepacivirus hominis,S086,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S086,0.0,Healthy,Viruses
+Human coronavirus 229E,S086,0.0,Healthy,Viruses
+Rhinovirus A,S086,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S077,0.0,Healthy,Viruses
+Hepacivirus hominis,S077,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S077,0.0,Healthy,Viruses
+Human coronavirus 229E,S077,0.0,Healthy,Viruses
+Rhinovirus A,S077,0.0,Healthy,Viruses
+Cytomegalovirus humanbeta5,S067,0.0,Healthy,Viruses
+Hepacivirus hominis,S067,0.0,Healthy,Viruses
+Human betaherpesvirus 6,S067,0.0,Healthy,Viruses
+Human coronavirus 229E,S067,0.0,Healthy,Viruses
+Rhinovirus A,S067,0.0,Healthy,Viruses
+Aspergillus niger,S053,0.0,Healthy,Fungi
+Malassezia restricta,S053,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S053,0.0,Healthy,Fungi
+Aspergillus niger,S042,0.0,Healthy,Fungi
+Malassezia restricta,S042,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S042,0.0,Healthy,Fungi
+Aspergillus niger,S075,0.0,Healthy,Fungi
+Malassezia restricta,S075,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S075,0.0,Healthy,Fungi
+Aspergillus niger,S044,0.0,Healthy,Fungi
+Malassezia restricta,S044,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S044,0.0,Healthy,Fungi
+Aspergillus niger,S038,0.0,Healthy,Fungi
+Malassezia restricta,S038,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S038,0.0,Healthy,Fungi
+Aspergillus niger,S018,0.0,Healthy,Fungi
+Malassezia restricta,S018,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S018,0.0,Healthy,Fungi
+Aspergillus niger,S031,0.0,Healthy,Fungi
+Malassezia restricta,S031,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S031,0.0,Healthy,Fungi
+Aspergillus niger,S035,0.0,Healthy,Fungi
+Malassezia restricta,S035,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S035,0.0,Healthy,Fungi
+Aspergillus niger,S058,0.0,Healthy,Fungi
+Malassezia restricta,S058,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S058,0.1616379310344827,Healthy,Fungi
+Aspergillus niger,S012,0.0,Healthy,Fungi
+Malassezia restricta,S012,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S012,0.0,Healthy,Fungi
+Aspergillus niger,S082,0.0,Healthy,Fungi
+Malassezia restricta,S082,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S082,0.0,Healthy,Fungi
+Aspergillus niger,S059,0.0,Healthy,Fungi
+Malassezia restricta,S059,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S059,0.0,Healthy,Fungi
+Aspergillus niger,S086,0.0,Healthy,Fungi
+Malassezia restricta,S086,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S086,0.0,Healthy,Fungi
+Aspergillus niger,S077,0.0,Healthy,Fungi
+Malassezia restricta,S077,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S077,0.0,Healthy,Fungi
+Aspergillus niger,S067,0.0,Healthy,Fungi
+Malassezia restricta,S067,0.0,Healthy,Fungi
+Pneumocystis jirovecii,S067,0.0,Healthy,Fungi
+Haemophilus influenzae,S063,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S063,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S063,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S063,0.0,IPF,Bacteria
+Pseudomonas synxantha,S063,0.0,IPF,Bacteria
+Staphylococcus hominis,S063,0.0,IPF,Bacteria
+Streptococcus anginosus,S063,0.0,IPF,Bacteria
+Haemophilus influenzae,S014,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S014,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S014,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S014,0.0,IPF,Bacteria
+Pseudomonas synxantha,S014,0.0,IPF,Bacteria
+Staphylococcus hominis,S014,0.0,IPF,Bacteria
+Streptococcus anginosus,S014,0.0,IPF,Bacteria
+Haemophilus influenzae,S028,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S028,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S028,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S028,0.0,IPF,Bacteria
+Pseudomonas synxantha,S028,0.0,IPF,Bacteria
+Staphylococcus hominis,S028,0.0,IPF,Bacteria
+Streptococcus anginosus,S028,0.0,IPF,Bacteria
+Haemophilus influenzae,S062,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S062,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S062,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S062,0.0,IPF,Bacteria
+Pseudomonas synxantha,S062,0.0,IPF,Bacteria
+Staphylococcus hominis,S062,0.0,IPF,Bacteria
+Streptococcus anginosus,S062,0.0,IPF,Bacteria
+Haemophilus influenzae,S080,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S080,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S080,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S080,0.0,IPF,Bacteria
+Pseudomonas synxantha,S080,0.0,IPF,Bacteria
+Staphylococcus hominis,S080,0.0,IPF,Bacteria
+Streptococcus anginosus,S080,0.0,IPF,Bacteria
+Haemophilus influenzae,S081,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S081,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S081,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S081,0.0,IPF,Bacteria
+Pseudomonas synxantha,S081,0.0,IPF,Bacteria
+Staphylococcus hominis,S081,0.0,IPF,Bacteria
+Streptococcus anginosus,S081,0.0,IPF,Bacteria
+Haemophilus influenzae,S045,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S045,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S045,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S045,0.0,IPF,Bacteria
+Pseudomonas synxantha,S045,0.0,IPF,Bacteria
+Staphylococcus hominis,S045,0.0,IPF,Bacteria
+Streptococcus anginosus,S045,0.0,IPF,Bacteria
+Haemophilus influenzae,S013,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S013,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S013,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S013,0.0,IPF,Bacteria
+Pseudomonas synxantha,S013,0.0,IPF,Bacteria
+Staphylococcus hominis,S013,0.0,IPF,Bacteria
+Streptococcus anginosus,S013,0.0,IPF,Bacteria
+Haemophilus influenzae,S084,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S084,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S084,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S084,0.0,IPF,Bacteria
+Pseudomonas synxantha,S084,0.0,IPF,Bacteria
+Staphylococcus hominis,S084,0.0,IPF,Bacteria
+Streptococcus anginosus,S084,0.0,IPF,Bacteria
+Haemophilus influenzae,S061,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S061,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S061,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S061,0.0,IPF,Bacteria
+Pseudomonas synxantha,S061,0.0,IPF,Bacteria
+Staphylococcus hominis,S061,0.0,IPF,Bacteria
+Streptococcus anginosus,S061,0.0,IPF,Bacteria
+Haemophilus influenzae,S076,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S076,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S076,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S076,0.0,IPF,Bacteria
+Pseudomonas synxantha,S076,0.0,IPF,Bacteria
+Staphylococcus hominis,S076,0.0,IPF,Bacteria
+Streptococcus anginosus,S076,0.0,IPF,Bacteria
+Haemophilus influenzae,S047,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S047,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S047,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S047,0.0,IPF,Bacteria
+Pseudomonas synxantha,S047,0.0,IPF,Bacteria
+Staphylococcus hominis,S047,0.0,IPF,Bacteria
+Streptococcus anginosus,S047,0.0,IPF,Bacteria
+Haemophilus influenzae,S070,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S070,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S070,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S070,0.0,IPF,Bacteria
+Pseudomonas synxantha,S070,0.0,IPF,Bacteria
+Staphylococcus hominis,S070,0.0,IPF,Bacteria
+Streptococcus anginosus,S070,0.0,IPF,Bacteria
+Haemophilus influenzae,S051,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S051,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S051,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S051,0.0,IPF,Bacteria
+Pseudomonas synxantha,S051,0.0,IPF,Bacteria
+Staphylococcus hominis,S051,0.0,IPF,Bacteria
+Streptococcus anginosus,S051,0.0,IPF,Bacteria
+Haemophilus influenzae,S040,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S040,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S040,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S040,0.0,IPF,Bacteria
+Pseudomonas synxantha,S040,0.0,IPF,Bacteria
+Staphylococcus hominis,S040,0.0,IPF,Bacteria
+Streptococcus anginosus,S040,0.0,IPF,Bacteria
+Haemophilus influenzae,S015,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S015,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S015,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S015,0.0,IPF,Bacteria
+Pseudomonas synxantha,S015,0.0,IPF,Bacteria
+Staphylococcus hominis,S015,0.0,IPF,Bacteria
+Streptococcus anginosus,S015,0.0,IPF,Bacteria
+Haemophilus influenzae,S046,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S046,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S046,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S046,0.0,IPF,Bacteria
+Pseudomonas synxantha,S046,0.0,IPF,Bacteria
+Staphylococcus hominis,S046,0.0,IPF,Bacteria
+Streptococcus anginosus,S046,0.0,IPF,Bacteria
+Haemophilus influenzae,S056,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S056,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S056,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S056,0.0,IPF,Bacteria
+Pseudomonas synxantha,S056,0.0,IPF,Bacteria
+Staphylococcus hominis,S056,0.0,IPF,Bacteria
+Streptococcus anginosus,S056,0.0,IPF,Bacteria
+Haemophilus influenzae,S065,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S065,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S065,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S065,0.0,IPF,Bacteria
+Pseudomonas synxantha,S065,0.0,IPF,Bacteria
+Staphylococcus hominis,S065,0.0,IPF,Bacteria
+Streptococcus anginosus,S065,0.0,IPF,Bacteria
+Haemophilus influenzae,S025,0.0,IPF,Bacteria
+Klebsiella pneumoniae,S025,0.0,IPF,Bacteria
+Pseudomonas aeruginosa,S025,0.0,IPF,Bacteria
+Pseudomonas fluorescens,S025,0.0,IPF,Bacteria
+Pseudomonas synxantha,S025,0.0,IPF,Bacteria
+Staphylococcus hominis,S025,0.0,IPF,Bacteria
+Streptococcus anginosus,S025,0.0,IPF,Bacteria
+Cytomegalovirus humanbeta5,S063,0.0,IPF,Viruses
+Hepacivirus hominis,S063,0.0,IPF,Viruses
+Human betaherpesvirus 6,S063,0.0,IPF,Viruses
+Human coronavirus 229E,S063,0.0,IPF,Viruses
+Rhinovirus A,S063,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S014,0.0,IPF,Viruses
+Hepacivirus hominis,S014,0.0,IPF,Viruses
+Human betaherpesvirus 6,S014,0.0,IPF,Viruses
+Human coronavirus 229E,S014,0.0,IPF,Viruses
+Rhinovirus A,S014,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S028,0.0,IPF,Viruses
+Hepacivirus hominis,S028,0.0,IPF,Viruses
+Human betaherpesvirus 6,S028,0.0,IPF,Viruses
+Human coronavirus 229E,S028,0.0,IPF,Viruses
+Rhinovirus A,S028,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S062,0.0,IPF,Viruses
+Hepacivirus hominis,S062,0.0,IPF,Viruses
+Human betaherpesvirus 6,S062,0.0,IPF,Viruses
+Human coronavirus 229E,S062,0.0,IPF,Viruses
+Rhinovirus A,S062,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S080,0.0,IPF,Viruses
+Hepacivirus hominis,S080,0.0,IPF,Viruses
+Human betaherpesvirus 6,S080,0.0,IPF,Viruses
+Human coronavirus 229E,S080,0.0,IPF,Viruses
+Rhinovirus A,S080,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S081,0.0,IPF,Viruses
+Hepacivirus hominis,S081,0.0,IPF,Viruses
+Human betaherpesvirus 6,S081,0.0,IPF,Viruses
+Human coronavirus 229E,S081,0.0,IPF,Viruses
+Rhinovirus A,S081,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S045,0.0,IPF,Viruses
+Hepacivirus hominis,S045,0.0,IPF,Viruses
+Human betaherpesvirus 6,S045,0.0,IPF,Viruses
+Human coronavirus 229E,S045,0.0,IPF,Viruses
+Rhinovirus A,S045,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S013,0.0,IPF,Viruses
+Hepacivirus hominis,S013,0.0,IPF,Viruses
+Human betaherpesvirus 6,S013,0.0,IPF,Viruses
+Human coronavirus 229E,S013,0.0,IPF,Viruses
+Rhinovirus A,S013,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S084,0.0,IPF,Viruses
+Hepacivirus hominis,S084,0.0,IPF,Viruses
+Human betaherpesvirus 6,S084,0.0,IPF,Viruses
+Human coronavirus 229E,S084,0.0,IPF,Viruses
+Rhinovirus A,S084,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S061,0.0,IPF,Viruses
+Hepacivirus hominis,S061,0.0,IPF,Viruses
+Human betaherpesvirus 6,S061,0.0,IPF,Viruses
+Human coronavirus 229E,S061,0.0,IPF,Viruses
+Rhinovirus A,S061,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S076,0.0,IPF,Viruses
+Hepacivirus hominis,S076,0.0,IPF,Viruses
+Human betaherpesvirus 6,S076,0.0,IPF,Viruses
+Human coronavirus 229E,S076,0.0,IPF,Viruses
+Rhinovirus A,S076,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S047,0.0,IPF,Viruses
+Hepacivirus hominis,S047,0.0,IPF,Viruses
+Human betaherpesvirus 6,S047,0.0,IPF,Viruses
+Human coronavirus 229E,S047,0.0,IPF,Viruses
+Rhinovirus A,S047,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S070,0.0,IPF,Viruses
+Hepacivirus hominis,S070,0.0,IPF,Viruses
+Human betaherpesvirus 6,S070,0.0,IPF,Viruses
+Human coronavirus 229E,S070,0.0,IPF,Viruses
+Rhinovirus A,S070,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S051,0.0,IPF,Viruses
+Hepacivirus hominis,S051,0.0,IPF,Viruses
+Human betaherpesvirus 6,S051,0.0,IPF,Viruses
+Human coronavirus 229E,S051,0.0,IPF,Viruses
+Rhinovirus A,S051,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S040,0.0,IPF,Viruses
+Hepacivirus hominis,S040,0.0,IPF,Viruses
+Human betaherpesvirus 6,S040,0.0,IPF,Viruses
+Human coronavirus 229E,S040,0.0,IPF,Viruses
+Rhinovirus A,S040,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S015,0.0,IPF,Viruses
+Hepacivirus hominis,S015,0.0,IPF,Viruses
+Human betaherpesvirus 6,S015,0.0,IPF,Viruses
+Human coronavirus 229E,S015,0.0,IPF,Viruses
+Rhinovirus A,S015,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S046,0.0,IPF,Viruses
+Hepacivirus hominis,S046,0.0,IPF,Viruses
+Human betaherpesvirus 6,S046,0.0,IPF,Viruses
+Human coronavirus 229E,S046,0.0,IPF,Viruses
+Rhinovirus A,S046,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S056,0.0,IPF,Viruses
+Hepacivirus hominis,S056,0.0,IPF,Viruses
+Human betaherpesvirus 6,S056,0.0,IPF,Viruses
+Human coronavirus 229E,S056,0.0,IPF,Viruses
+Rhinovirus A,S056,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S065,0.0,IPF,Viruses
+Hepacivirus hominis,S065,0.0,IPF,Viruses
+Human betaherpesvirus 6,S065,0.0,IPF,Viruses
+Human coronavirus 229E,S065,0.0,IPF,Viruses
+Rhinovirus A,S065,0.0,IPF,Viruses
+Cytomegalovirus humanbeta5,S025,0.0,IPF,Viruses
+Hepacivirus hominis,S025,0.0,IPF,Viruses
+Human betaherpesvirus 6,S025,0.0,IPF,Viruses
+Human coronavirus 229E,S025,0.0,IPF,Viruses
+Rhinovirus A,S025,0.0,IPF,Viruses
+Aspergillus niger,S063,0.0,IPF,Fungi
+Malassezia restricta,S063,0.0,IPF,Fungi
+Pneumocystis jirovecii,S063,0.0,IPF,Fungi
+Aspergillus niger,S014,0.0,IPF,Fungi
+Malassezia restricta,S014,0.0,IPF,Fungi
+Pneumocystis jirovecii,S014,0.0,IPF,Fungi
+Aspergillus niger,S028,0.0,IPF,Fungi
+Malassezia restricta,S028,0.0,IPF,Fungi
+Pneumocystis jirovecii,S028,0.0,IPF,Fungi
+Aspergillus niger,S062,0.0,IPF,Fungi
+Malassezia restricta,S062,0.0,IPF,Fungi
+Pneumocystis jirovecii,S062,0.0,IPF,Fungi
+Aspergillus niger,S080,0.0,IPF,Fungi
+Malassezia restricta,S080,0.0,IPF,Fungi
+Pneumocystis jirovecii,S080,0.0,IPF,Fungi
+Aspergillus niger,S081,0.0,IPF,Fungi
+Malassezia restricta,S081,0.0,IPF,Fungi
+Pneumocystis jirovecii,S081,0.0,IPF,Fungi
+Aspergillus niger,S045,0.0,IPF,Fungi
+Malassezia restricta,S045,0.0,IPF,Fungi
+Pneumocystis jirovecii,S045,0.0,IPF,Fungi
+Aspergillus niger,S013,0.0,IPF,Fungi
+Malassezia restricta,S013,0.0,IPF,Fungi
+Pneumocystis jirovecii,S013,0.0,IPF,Fungi
+Aspergillus niger,S084,0.0,IPF,Fungi
+Malassezia restricta,S084,0.0,IPF,Fungi
+Pneumocystis jirovecii,S084,0.0,IPF,Fungi
+Aspergillus niger,S061,0.0,IPF,Fungi
+Malassezia restricta,S061,0.0,IPF,Fungi
+Pneumocystis jirovecii,S061,0.0,IPF,Fungi
+Aspergillus niger,S076,0.0,IPF,Fungi
+Malassezia restricta,S076,0.0,IPF,Fungi
+Pneumocystis jirovecii,S076,0.0,IPF,Fungi
+Aspergillus niger,S047,0.0,IPF,Fungi
+Malassezia restricta,S047,0.0,IPF,Fungi
+Pneumocystis jirovecii,S047,0.0,IPF,Fungi
+Aspergillus niger,S070,0.0,IPF,Fungi
+Malassezia restricta,S070,0.0,IPF,Fungi
+Pneumocystis jirovecii,S070,0.0,IPF,Fungi
+Aspergillus niger,S051,0.0,IPF,Fungi
+Malassezia restricta,S051,0.0,IPF,Fungi
+Pneumocystis jirovecii,S051,0.0,IPF,Fungi
+Aspergillus niger,S040,0.0,IPF,Fungi
+Malassezia restricta,S040,0.0,IPF,Fungi
+Pneumocystis jirovecii,S040,0.0,IPF,Fungi
+Aspergillus niger,S015,0.0,IPF,Fungi
+Malassezia restricta,S015,0.0,IPF,Fungi
+Pneumocystis jirovecii,S015,0.0,IPF,Fungi
+Aspergillus niger,S046,0.0,IPF,Fungi
+Malassezia restricta,S046,0.0,IPF,Fungi
+Pneumocystis jirovecii,S046,0.0,IPF,Fungi
+Aspergillus niger,S056,0.0,IPF,Fungi
+Malassezia restricta,S056,0.0,IPF,Fungi
+Pneumocystis jirovecii,S056,0.0,IPF,Fungi
+Aspergillus niger,S065,0.0,IPF,Fungi
+Malassezia restricta,S065,0.0,IPF,Fungi
+Pneumocystis jirovecii,S065,0.0,IPF,Fungi
+Aspergillus niger,S025,0.0,IPF,Fungi
+Malassezia restricta,S025,0.0,IPF,Fungi
+Pneumocystis jirovecii,S025,0.0,IPF,Fungi
+Haemophilus influenzae,S052,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S052,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S052,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S052,0.0,COPD,Bacteria
+Pseudomonas synxantha,S052,0.0,COPD,Bacteria
+Staphylococcus hominis,S052,0.0,COPD,Bacteria
+Streptococcus anginosus,S052,0.0,COPD,Bacteria
+Haemophilus influenzae,S041,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S041,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S041,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S041,0.0,COPD,Bacteria
+Pseudomonas synxantha,S041,0.0,COPD,Bacteria
+Staphylococcus hominis,S041,0.0,COPD,Bacteria
+Streptococcus anginosus,S041,0.0,COPD,Bacteria
+Haemophilus influenzae,S003,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S003,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S003,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S003,0.0,COPD,Bacteria
+Pseudomonas synxantha,S003,0.0,COPD,Bacteria
+Staphylococcus hominis,S003,0.0,COPD,Bacteria
+Streptococcus anginosus,S003,0.0,COPD,Bacteria
+Haemophilus influenzae,S060,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S060,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S060,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S060,0.0,COPD,Bacteria
+Pseudomonas synxantha,S060,0.0,COPD,Bacteria
+Staphylococcus hominis,S060,0.0,COPD,Bacteria
+Streptococcus anginosus,S060,0.0,COPD,Bacteria
+Haemophilus influenzae,S066,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S066,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S066,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S066,0.0,COPD,Bacteria
+Pseudomonas synxantha,S066,0.0,COPD,Bacteria
+Staphylococcus hominis,S066,0.0,COPD,Bacteria
+Streptococcus anginosus,S066,0.0,COPD,Bacteria
+Haemophilus influenzae,S027,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S027,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S027,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S027,0.0,COPD,Bacteria
+Pseudomonas synxantha,S027,0.0,COPD,Bacteria
+Staphylococcus hominis,S027,0.0,COPD,Bacteria
+Streptococcus anginosus,S027,0.0,COPD,Bacteria
+Haemophilus influenzae,S085,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S085,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S085,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S085,0.0,COPD,Bacteria
+Pseudomonas synxantha,S085,0.0,COPD,Bacteria
+Staphylococcus hominis,S085,0.0,COPD,Bacteria
+Streptococcus anginosus,S085,0.0,COPD,Bacteria
+Haemophilus influenzae,S023,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S023,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S023,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S023,0.0,COPD,Bacteria
+Pseudomonas synxantha,S023,0.0,COPD,Bacteria
+Staphylococcus hominis,S023,0.0,COPD,Bacteria
+Streptococcus anginosus,S023,0.0,COPD,Bacteria
+Haemophilus influenzae,S074,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S074,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S074,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S074,0.0,COPD,Bacteria
+Pseudomonas synxantha,S074,0.0,COPD,Bacteria
+Staphylococcus hominis,S074,0.0,COPD,Bacteria
+Streptococcus anginosus,S074,0.0,COPD,Bacteria
+Haemophilus influenzae,S036,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S036,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S036,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S036,0.0,COPD,Bacteria
+Pseudomonas synxantha,S036,0.0,COPD,Bacteria
+Staphylococcus hominis,S036,0.0,COPD,Bacteria
+Streptococcus anginosus,S036,0.0,COPD,Bacteria
+Haemophilus influenzae,S002,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S002,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S002,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S002,0.0,COPD,Bacteria
+Pseudomonas synxantha,S002,0.0,COPD,Bacteria
+Staphylococcus hominis,S002,0.0,COPD,Bacteria
+Streptococcus anginosus,S002,0.0,COPD,Bacteria
+Haemophilus influenzae,S009,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S009,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S009,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S009,0.0,COPD,Bacteria
+Pseudomonas synxantha,S009,0.0,COPD,Bacteria
+Staphylococcus hominis,S009,0.0,COPD,Bacteria
+Streptococcus anginosus,S009,0.0,COPD,Bacteria
+Haemophilus influenzae,S021,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S021,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S021,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S021,0.0,COPD,Bacteria
+Pseudomonas synxantha,S021,0.0,COPD,Bacteria
+Staphylococcus hominis,S021,0.0,COPD,Bacteria
+Streptococcus anginosus,S021,0.0,COPD,Bacteria
+Haemophilus influenzae,S019,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S019,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S019,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S019,0.0,COPD,Bacteria
+Pseudomonas synxantha,S019,0.0,COPD,Bacteria
+Staphylococcus hominis,S019,0.0,COPD,Bacteria
+Streptococcus anginosus,S019,0.0,COPD,Bacteria
+Haemophilus influenzae,S055,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S055,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S055,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S055,0.0,COPD,Bacteria
+Pseudomonas synxantha,S055,0.0,COPD,Bacteria
+Staphylococcus hominis,S055,0.0,COPD,Bacteria
+Streptococcus anginosus,S055,0.0,COPD,Bacteria
+Haemophilus influenzae,S010,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S010,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S010,0.8242495269831408,COPD,Bacteria
+Pseudomonas fluorescens,S010,0.0,COPD,Bacteria
+Pseudomonas synxantha,S010,0.0,COPD,Bacteria
+Staphylococcus hominis,S010,0.0,COPD,Bacteria
+Streptococcus anginosus,S010,0.0,COPD,Bacteria
+Haemophilus influenzae,S011,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S011,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S011,0.1414511694624855,COPD,Bacteria
+Pseudomonas fluorescens,S011,0.0,COPD,Bacteria
+Pseudomonas synxantha,S011,0.0,COPD,Bacteria
+Staphylococcus hominis,S011,0.0,COPD,Bacteria
+Streptococcus anginosus,S011,0.0,COPD,Bacteria
+Haemophilus influenzae,S008,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S008,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S008,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S008,0.0,COPD,Bacteria
+Pseudomonas synxantha,S008,0.0,COPD,Bacteria
+Staphylococcus hominis,S008,0.0,COPD,Bacteria
+Streptococcus anginosus,S008,0.0,COPD,Bacteria
+Haemophilus influenzae,S032,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S032,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S032,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S032,0.0,COPD,Bacteria
+Pseudomonas synxantha,S032,0.0,COPD,Bacteria
+Staphylococcus hominis,S032,0.0,COPD,Bacteria
+Streptococcus anginosus,S032,0.0,COPD,Bacteria
+Haemophilus influenzae,S022,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S022,0.0343339219148518,COPD,Bacteria
+Pseudomonas aeruginosa,S022,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S022,0.0,COPD,Bacteria
+Pseudomonas synxantha,S022,0.0,COPD,Bacteria
+Staphylococcus hominis,S022,0.0,COPD,Bacteria
+Streptococcus anginosus,S022,0.0,COPD,Bacteria
+Haemophilus influenzae,S039,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S039,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S039,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S039,0.0,COPD,Bacteria
+Pseudomonas synxantha,S039,0.0,COPD,Bacteria
+Staphylococcus hominis,S039,0.0,COPD,Bacteria
+Streptococcus anginosus,S039,0.0,COPD,Bacteria
+Haemophilus influenzae,S016,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S016,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S016,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S016,0.0,COPD,Bacteria
+Pseudomonas synxantha,S016,0.0,COPD,Bacteria
+Staphylococcus hominis,S016,0.0,COPD,Bacteria
+Streptococcus anginosus,S016,0.0,COPD,Bacteria
+Haemophilus influenzae,S034,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S034,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S034,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S034,0.0,COPD,Bacteria
+Pseudomonas synxantha,S034,0.0,COPD,Bacteria
+Staphylococcus hominis,S034,0.0,COPD,Bacteria
+Streptococcus anginosus,S034,0.0,COPD,Bacteria
+Haemophilus influenzae,S029,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S029,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S029,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S029,0.0,COPD,Bacteria
+Pseudomonas synxantha,S029,0.0,COPD,Bacteria
+Staphylococcus hominis,S029,0.0,COPD,Bacteria
+Streptococcus anginosus,S029,0.0,COPD,Bacteria
+Haemophilus influenzae,S026,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S026,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S026,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S026,0.0,COPD,Bacteria
+Pseudomonas synxantha,S026,0.0,COPD,Bacteria
+Staphylococcus hominis,S026,0.0,COPD,Bacteria
+Streptococcus anginosus,S026,0.0,COPD,Bacteria
+Haemophilus influenzae,S050,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S050,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S050,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S050,0.0,COPD,Bacteria
+Pseudomonas synxantha,S050,0.0,COPD,Bacteria
+Staphylococcus hominis,S050,0.0,COPD,Bacteria
+Streptococcus anginosus,S050,0.0,COPD,Bacteria
+Haemophilus influenzae,S073,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S073,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S073,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S073,0.0,COPD,Bacteria
+Pseudomonas synxantha,S073,0.0,COPD,Bacteria
+Staphylococcus hominis,S073,0.0,COPD,Bacteria
+Streptococcus anginosus,S073,0.0,COPD,Bacteria
+Haemophilus influenzae,S024,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S024,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S024,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S024,0.0,COPD,Bacteria
+Pseudomonas synxantha,S024,0.0,COPD,Bacteria
+Staphylococcus hominis,S024,0.0,COPD,Bacteria
+Streptococcus anginosus,S024,0.0,COPD,Bacteria
+Haemophilus influenzae,S033,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S033,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S033,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S033,0.0,COPD,Bacteria
+Pseudomonas synxantha,S033,0.0,COPD,Bacteria
+Staphylococcus hominis,S033,0.0,COPD,Bacteria
+Streptococcus anginosus,S033,0.0,COPD,Bacteria
+Haemophilus influenzae,S079,0.0,COPD,Bacteria
+Klebsiella pneumoniae,S079,0.0,COPD,Bacteria
+Pseudomonas aeruginosa,S079,0.0,COPD,Bacteria
+Pseudomonas fluorescens,S079,0.0,COPD,Bacteria
+Pseudomonas synxantha,S079,0.0,COPD,Bacteria
+Staphylococcus hominis,S079,0.0,COPD,Bacteria
+Streptococcus anginosus,S079,0.0,COPD,Bacteria
+Cytomegalovirus humanbeta5,S052,0.0,COPD,Viruses
+Hepacivirus hominis,S052,0.0,COPD,Viruses
+Human betaherpesvirus 6,S052,0.0,COPD,Viruses
+Human coronavirus 229E,S052,0.0,COPD,Viruses
+Rhinovirus A,S052,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S041,0.0,COPD,Viruses
+Hepacivirus hominis,S041,0.0,COPD,Viruses
+Human betaherpesvirus 6,S041,0.0,COPD,Viruses
+Human coronavirus 229E,S041,0.0,COPD,Viruses
+Rhinovirus A,S041,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S003,0.0,COPD,Viruses
+Hepacivirus hominis,S003,0.0,COPD,Viruses
+Human betaherpesvirus 6,S003,0.0,COPD,Viruses
+Human coronavirus 229E,S003,0.0,COPD,Viruses
+Rhinovirus A,S003,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S060,0.0,COPD,Viruses
+Hepacivirus hominis,S060,0.0,COPD,Viruses
+Human betaherpesvirus 6,S060,0.0,COPD,Viruses
+Human coronavirus 229E,S060,0.0,COPD,Viruses
+Rhinovirus A,S060,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S066,0.0,COPD,Viruses
+Hepacivirus hominis,S066,0.0,COPD,Viruses
+Human betaherpesvirus 6,S066,0.0,COPD,Viruses
+Human coronavirus 229E,S066,0.0,COPD,Viruses
+Rhinovirus A,S066,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S027,0.0,COPD,Viruses
+Hepacivirus hominis,S027,0.0,COPD,Viruses
+Human betaherpesvirus 6,S027,0.0,COPD,Viruses
+Human coronavirus 229E,S027,0.0,COPD,Viruses
+Rhinovirus A,S027,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S085,0.0,COPD,Viruses
+Hepacivirus hominis,S085,0.0,COPD,Viruses
+Human betaherpesvirus 6,S085,0.0,COPD,Viruses
+Human coronavirus 229E,S085,0.0,COPD,Viruses
+Rhinovirus A,S085,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S023,0.0,COPD,Viruses
+Hepacivirus hominis,S023,0.0,COPD,Viruses
+Human betaherpesvirus 6,S023,0.0,COPD,Viruses
+Human coronavirus 229E,S023,0.0,COPD,Viruses
+Rhinovirus A,S023,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S074,0.0,COPD,Viruses
+Hepacivirus hominis,S074,0.0,COPD,Viruses
+Human betaherpesvirus 6,S074,0.0,COPD,Viruses
+Human coronavirus 229E,S074,0.0,COPD,Viruses
+Rhinovirus A,S074,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S036,0.0,COPD,Viruses
+Hepacivirus hominis,S036,0.0,COPD,Viruses
+Human betaherpesvirus 6,S036,0.0,COPD,Viruses
+Human coronavirus 229E,S036,0.0,COPD,Viruses
+Rhinovirus A,S036,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S002,0.0,COPD,Viruses
+Hepacivirus hominis,S002,0.0,COPD,Viruses
+Human betaherpesvirus 6,S002,0.1184573002754821,COPD,Viruses
+Human coronavirus 229E,S002,0.0,COPD,Viruses
+Rhinovirus A,S002,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S009,0.0,COPD,Viruses
+Hepacivirus hominis,S009,0.0,COPD,Viruses
+Human betaherpesvirus 6,S009,0.0,COPD,Viruses
+Human coronavirus 229E,S009,0.0,COPD,Viruses
+Rhinovirus A,S009,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S021,0.0,COPD,Viruses
+Hepacivirus hominis,S021,0.0,COPD,Viruses
+Human betaherpesvirus 6,S021,0.0,COPD,Viruses
+Human coronavirus 229E,S021,0.0,COPD,Viruses
+Rhinovirus A,S021,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S019,0.0,COPD,Viruses
+Hepacivirus hominis,S019,0.0,COPD,Viruses
+Human betaherpesvirus 6,S019,0.0,COPD,Viruses
+Human coronavirus 229E,S019,0.0,COPD,Viruses
+Rhinovirus A,S019,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S055,0.0,COPD,Viruses
+Hepacivirus hominis,S055,0.0,COPD,Viruses
+Human betaherpesvirus 6,S055,0.0,COPD,Viruses
+Human coronavirus 229E,S055,0.0,COPD,Viruses
+Rhinovirus A,S055,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S010,0.0,COPD,Viruses
+Hepacivirus hominis,S010,0.0,COPD,Viruses
+Human betaherpesvirus 6,S010,0.0,COPD,Viruses
+Human coronavirus 229E,S010,0.0,COPD,Viruses
+Rhinovirus A,S010,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S011,0.0,COPD,Viruses
+Hepacivirus hominis,S011,0.0,COPD,Viruses
+Human betaherpesvirus 6,S011,0.0,COPD,Viruses
+Human coronavirus 229E,S011,0.0,COPD,Viruses
+Rhinovirus A,S011,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S008,0.0,COPD,Viruses
+Hepacivirus hominis,S008,0.0,COPD,Viruses
+Human betaherpesvirus 6,S008,0.0,COPD,Viruses
+Human coronavirus 229E,S008,0.0,COPD,Viruses
+Rhinovirus A,S008,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S032,0.0,COPD,Viruses
+Hepacivirus hominis,S032,0.0,COPD,Viruses
+Human betaherpesvirus 6,S032,0.0,COPD,Viruses
+Human coronavirus 229E,S032,0.0,COPD,Viruses
+Rhinovirus A,S032,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S022,0.0,COPD,Viruses
+Hepacivirus hominis,S022,0.0,COPD,Viruses
+Human betaherpesvirus 6,S022,0.0,COPD,Viruses
+Human coronavirus 229E,S022,0.0,COPD,Viruses
+Rhinovirus A,S022,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S039,0.0,COPD,Viruses
+Hepacivirus hominis,S039,0.0,COPD,Viruses
+Human betaherpesvirus 6,S039,0.0,COPD,Viruses
+Human coronavirus 229E,S039,0.0,COPD,Viruses
+Rhinovirus A,S039,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S016,0.0,COPD,Viruses
+Hepacivirus hominis,S016,0.0,COPD,Viruses
+Human betaherpesvirus 6,S016,0.0,COPD,Viruses
+Human coronavirus 229E,S016,0.0,COPD,Viruses
+Rhinovirus A,S016,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S034,0.0,COPD,Viruses
+Hepacivirus hominis,S034,0.0,COPD,Viruses
+Human betaherpesvirus 6,S034,0.0,COPD,Viruses
+Human coronavirus 229E,S034,0.0,COPD,Viruses
+Rhinovirus A,S034,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S029,0.0,COPD,Viruses
+Hepacivirus hominis,S029,0.0,COPD,Viruses
+Human betaherpesvirus 6,S029,0.0,COPD,Viruses
+Human coronavirus 229E,S029,0.0,COPD,Viruses
+Rhinovirus A,S029,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S026,0.0,COPD,Viruses
+Hepacivirus hominis,S026,0.0,COPD,Viruses
+Human betaherpesvirus 6,S026,0.0,COPD,Viruses
+Human coronavirus 229E,S026,0.0,COPD,Viruses
+Rhinovirus A,S026,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S050,0.0,COPD,Viruses
+Hepacivirus hominis,S050,0.0,COPD,Viruses
+Human betaherpesvirus 6,S050,0.0,COPD,Viruses
+Human coronavirus 229E,S050,0.0,COPD,Viruses
+Rhinovirus A,S050,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S073,0.0,COPD,Viruses
+Hepacivirus hominis,S073,0.0,COPD,Viruses
+Human betaherpesvirus 6,S073,0.0,COPD,Viruses
+Human coronavirus 229E,S073,0.0,COPD,Viruses
+Rhinovirus A,S073,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S024,0.0,COPD,Viruses
+Hepacivirus hominis,S024,0.0,COPD,Viruses
+Human betaherpesvirus 6,S024,0.0,COPD,Viruses
+Human coronavirus 229E,S024,0.0,COPD,Viruses
+Rhinovirus A,S024,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S033,0.0,COPD,Viruses
+Hepacivirus hominis,S033,0.0,COPD,Viruses
+Human betaherpesvirus 6,S033,0.0,COPD,Viruses
+Human coronavirus 229E,S033,0.0,COPD,Viruses
+Rhinovirus A,S033,0.0,COPD,Viruses
+Cytomegalovirus humanbeta5,S079,0.0,COPD,Viruses
+Hepacivirus hominis,S079,0.0,COPD,Viruses
+Human betaherpesvirus 6,S079,0.0,COPD,Viruses
+Human coronavirus 229E,S079,0.0,COPD,Viruses
+Rhinovirus A,S079,0.0,COPD,Viruses
+Aspergillus niger,S052,0.0,COPD,Fungi
+Malassezia restricta,S052,0.0,COPD,Fungi
+Pneumocystis jirovecii,S052,0.0,COPD,Fungi
+Aspergillus niger,S041,0.0,COPD,Fungi
+Malassezia restricta,S041,0.0,COPD,Fungi
+Pneumocystis jirovecii,S041,0.0,COPD,Fungi
+Aspergillus niger,S003,0.0,COPD,Fungi
+Malassezia restricta,S003,0.0,COPD,Fungi
+Pneumocystis jirovecii,S003,0.0,COPD,Fungi
+Aspergillus niger,S060,0.0,COPD,Fungi
+Malassezia restricta,S060,0.0,COPD,Fungi
+Pneumocystis jirovecii,S060,0.0,COPD,Fungi
+Aspergillus niger,S066,0.0,COPD,Fungi
+Malassezia restricta,S066,0.0,COPD,Fungi
+Pneumocystis jirovecii,S066,0.0,COPD,Fungi
+Aspergillus niger,S027,0.0,COPD,Fungi
+Malassezia restricta,S027,0.0,COPD,Fungi
+Pneumocystis jirovecii,S027,0.0,COPD,Fungi
+Aspergillus niger,S085,0.0,COPD,Fungi
+Malassezia restricta,S085,0.0,COPD,Fungi
+Pneumocystis jirovecii,S085,0.0,COPD,Fungi
+Aspergillus niger,S023,0.0,COPD,Fungi
+Malassezia restricta,S023,0.0,COPD,Fungi
+Pneumocystis jirovecii,S023,0.0,COPD,Fungi
+Aspergillus niger,S074,0.0,COPD,Fungi
+Malassezia restricta,S074,0.0,COPD,Fungi
+Pneumocystis jirovecii,S074,0.0,COPD,Fungi
+Aspergillus niger,S036,0.0,COPD,Fungi
+Malassezia restricta,S036,0.0,COPD,Fungi
+Pneumocystis jirovecii,S036,0.0,COPD,Fungi
+Aspergillus niger,S002,0.0,COPD,Fungi
+Malassezia restricta,S002,0.0,COPD,Fungi
+Pneumocystis jirovecii,S002,0.0,COPD,Fungi
+Aspergillus niger,S009,0.0,COPD,Fungi
+Malassezia restricta,S009,0.0,COPD,Fungi
+Pneumocystis jirovecii,S009,0.0,COPD,Fungi
+Aspergillus niger,S021,0.0,COPD,Fungi
+Malassezia restricta,S021,0.0,COPD,Fungi
+Pneumocystis jirovecii,S021,0.0,COPD,Fungi
+Aspergillus niger,S019,0.0,COPD,Fungi
+Malassezia restricta,S019,0.0,COPD,Fungi
+Pneumocystis jirovecii,S019,0.0,COPD,Fungi
+Aspergillus niger,S055,0.0,COPD,Fungi
+Malassezia restricta,S055,0.0,COPD,Fungi
+Pneumocystis jirovecii,S055,0.0,COPD,Fungi
+Aspergillus niger,S010,0.0,COPD,Fungi
+Malassezia restricta,S010,0.0,COPD,Fungi
+Pneumocystis jirovecii,S010,0.0,COPD,Fungi
+Aspergillus niger,S011,0.0,COPD,Fungi
+Malassezia restricta,S011,0.0,COPD,Fungi
+Pneumocystis jirovecii,S011,0.0,COPD,Fungi
+Aspergillus niger,S008,0.0,COPD,Fungi
+Malassezia restricta,S008,0.0,COPD,Fungi
+Pneumocystis jirovecii,S008,0.0,COPD,Fungi
+Aspergillus niger,S032,0.0,COPD,Fungi
+Malassezia restricta,S032,0.0,COPD,Fungi
+Pneumocystis jirovecii,S032,0.0,COPD,Fungi
+Aspergillus niger,S022,0.0,COPD,Fungi
+Malassezia restricta,S022,0.0,COPD,Fungi
+Pneumocystis jirovecii,S022,0.0,COPD,Fungi
+Aspergillus niger,S039,0.0,COPD,Fungi
+Malassezia restricta,S039,0.0,COPD,Fungi
+Pneumocystis jirovecii,S039,0.0,COPD,Fungi
+Aspergillus niger,S016,0.0,COPD,Fungi
+Malassezia restricta,S016,0.0,COPD,Fungi
+Pneumocystis jirovecii,S016,0.0,COPD,Fungi
+Aspergillus niger,S034,0.0,COPD,Fungi
+Malassezia restricta,S034,0.0,COPD,Fungi
+Pneumocystis jirovecii,S034,0.0,COPD,Fungi
+Aspergillus niger,S029,0.0,COPD,Fungi
+Malassezia restricta,S029,0.0,COPD,Fungi
+Pneumocystis jirovecii,S029,0.0,COPD,Fungi
+Aspergillus niger,S026,0.0,COPD,Fungi
+Malassezia restricta,S026,0.0,COPD,Fungi
+Pneumocystis jirovecii,S026,0.0,COPD,Fungi
+Aspergillus niger,S050,0.0,COPD,Fungi
+Malassezia restricta,S050,0.0,COPD,Fungi
+Pneumocystis jirovecii,S050,0.0,COPD,Fungi
+Aspergillus niger,S073,0.0,COPD,Fungi
+Malassezia restricta,S073,0.0,COPD,Fungi
+Pneumocystis jirovecii,S073,0.0,COPD,Fungi
+Aspergillus niger,S024,0.0,COPD,Fungi
+Malassezia restricta,S024,0.0,COPD,Fungi
+Pneumocystis jirovecii,S024,0.0,COPD,Fungi
+Aspergillus niger,S033,0.0,COPD,Fungi
+Malassezia restricta,S033,0.0,COPD,Fungi
+Pneumocystis jirovecii,S033,0.0,COPD,Fungi
+Aspergillus niger,S079,0.0,COPD,Fungi
+Malassezia restricta,S079,0.0,COPD,Fungi
+Pneumocystis jirovecii,S079,0.0,COPD,Fungi
+Haemophilus influenzae,S064,0.0,CF,Bacteria
+Klebsiella pneumoniae,S064,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S064,0.6923880357183849,CF,Bacteria
+Pseudomonas fluorescens,S064,0.0,CF,Bacteria
+Pseudomonas synxantha,S064,0.0,CF,Bacteria
+Staphylococcus hominis,S064,0.0,CF,Bacteria
+Streptococcus anginosus,S064,0.0,CF,Bacteria
+Haemophilus influenzae,S072,0.0,CF,Bacteria
+Klebsiella pneumoniae,S072,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S072,0.0,CF,Bacteria
+Pseudomonas fluorescens,S072,0.0,CF,Bacteria
+Pseudomonas synxantha,S072,0.0,CF,Bacteria
+Staphylococcus hominis,S072,0.0,CF,Bacteria
+Streptococcus anginosus,S072,0.0,CF,Bacteria
+Haemophilus influenzae,S037,0.0,CF,Bacteria
+Klebsiella pneumoniae,S037,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S037,0.0,CF,Bacteria
+Pseudomonas fluorescens,S037,0.0,CF,Bacteria
+Pseudomonas synxantha,S037,0.0,CF,Bacteria
+Staphylococcus hominis,S037,0.0,CF,Bacteria
+Streptococcus anginosus,S037,0.0,CF,Bacteria
+Haemophilus influenzae,S069,0.0,CF,Bacteria
+Klebsiella pneumoniae,S069,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S069,0.0,CF,Bacteria
+Pseudomonas fluorescens,S069,0.0,CF,Bacteria
+Pseudomonas synxantha,S069,0.0,CF,Bacteria
+Staphylococcus hominis,S069,0.0,CF,Bacteria
+Streptococcus anginosus,S069,0.0,CF,Bacteria
+Haemophilus influenzae,S004,0.0,CF,Bacteria
+Klebsiella pneumoniae,S004,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S004,2.9043682078134827,CF,Bacteria
+Pseudomonas fluorescens,S004,0.0,CF,Bacteria
+Pseudomonas synxantha,S004,0.0,CF,Bacteria
+Staphylococcus hominis,S004,0.0,CF,Bacteria
+Streptococcus anginosus,S004,0.0,CF,Bacteria
+Haemophilus influenzae,S007,0.0,CF,Bacteria
+Klebsiella pneumoniae,S007,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S007,0.0,CF,Bacteria
+Pseudomonas fluorescens,S007,0.0,CF,Bacteria
+Pseudomonas synxantha,S007,0.0,CF,Bacteria
+Staphylococcus hominis,S007,0.0,CF,Bacteria
+Streptococcus anginosus,S007,0.0,CF,Bacteria
+Haemophilus influenzae,S017,0.0,CF,Bacteria
+Klebsiella pneumoniae,S017,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S017,0.0,CF,Bacteria
+Pseudomonas fluorescens,S017,0.0,CF,Bacteria
+Pseudomonas synxantha,S017,0.0,CF,Bacteria
+Staphylococcus hominis,S017,0.0,CF,Bacteria
+Streptococcus anginosus,S017,0.0,CF,Bacteria
+Haemophilus influenzae,S083,0.0,CF,Bacteria
+Klebsiella pneumoniae,S083,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S083,4.753157764385371,CF,Bacteria
+Pseudomonas fluorescens,S083,0.0,CF,Bacteria
+Pseudomonas synxantha,S083,0.0,CF,Bacteria
+Staphylococcus hominis,S083,0.0,CF,Bacteria
+Streptococcus anginosus,S083,0.0,CF,Bacteria
+Haemophilus influenzae,S071,0.0,CF,Bacteria
+Klebsiella pneumoniae,S071,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S071,0.239827354807223,CF,Bacteria
+Pseudomonas fluorescens,S071,0.0,CF,Bacteria
+Pseudomonas synxantha,S071,0.0,CF,Bacteria
+Staphylococcus hominis,S071,0.0,CF,Bacteria
+Streptococcus anginosus,S071,0.0,CF,Bacteria
+Haemophilus influenzae,S005,0.0,CF,Bacteria
+Klebsiella pneumoniae,S005,0.0207047742773627,CF,Bacteria
+Pseudomonas aeruginosa,S005,0.0887057486196817,CF,Bacteria
+Pseudomonas fluorescens,S005,0.0,CF,Bacteria
+Pseudomonas synxantha,S005,0.0,CF,Bacteria
+Staphylococcus hominis,S005,0.0,CF,Bacteria
+Streptococcus anginosus,S005,0.0,CF,Bacteria
+Haemophilus influenzae,S030,0.0,CF,Bacteria
+Klebsiella pneumoniae,S030,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S030,0.7469802924348379,CF,Bacteria
+Pseudomonas fluorescens,S030,0.0,CF,Bacteria
+Pseudomonas synxantha,S030,0.0,CF,Bacteria
+Staphylococcus hominis,S030,0.0,CF,Bacteria
+Streptococcus anginosus,S030,0.0,CF,Bacteria
+Haemophilus influenzae,S068,0.0,CF,Bacteria
+Klebsiella pneumoniae,S068,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S068,0.0,CF,Bacteria
+Pseudomonas fluorescens,S068,0.0,CF,Bacteria
+Pseudomonas synxantha,S068,0.0,CF,Bacteria
+Staphylococcus hominis,S068,0.2283310252477252,CF,Bacteria
+Streptococcus anginosus,S068,0.0,CF,Bacteria
+Haemophilus influenzae,S020,0.0,CF,Bacteria
+Klebsiella pneumoniae,S020,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S020,0.0,CF,Bacteria
+Pseudomonas fluorescens,S020,0.0,CF,Bacteria
+Pseudomonas synxantha,S020,0.0,CF,Bacteria
+Staphylococcus hominis,S020,0.0,CF,Bacteria
+Streptococcus anginosus,S020,0.0,CF,Bacteria
+Haemophilus influenzae,S049,0.0,CF,Bacteria
+Klebsiella pneumoniae,S049,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S049,0.0,CF,Bacteria
+Pseudomonas fluorescens,S049,0.0,CF,Bacteria
+Pseudomonas synxantha,S049,0.0,CF,Bacteria
+Staphylococcus hominis,S049,0.0,CF,Bacteria
+Streptococcus anginosus,S049,0.0,CF,Bacteria
+Haemophilus influenzae,S054,0.0,CF,Bacteria
+Klebsiella pneumoniae,S054,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S054,0.0,CF,Bacteria
+Pseudomonas fluorescens,S054,0.0,CF,Bacteria
+Pseudomonas synxantha,S054,0.0,CF,Bacteria
+Staphylococcus hominis,S054,0.0,CF,Bacteria
+Streptococcus anginosus,S054,0.0,CF,Bacteria
+Haemophilus influenzae,S043,0.0,CF,Bacteria
+Klebsiella pneumoniae,S043,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S043,0.0,CF,Bacteria
+Pseudomonas fluorescens,S043,0.0,CF,Bacteria
+Pseudomonas synxantha,S043,0.0,CF,Bacteria
+Staphylococcus hominis,S043,0.0,CF,Bacteria
+Streptococcus anginosus,S043,0.0,CF,Bacteria
+Haemophilus influenzae,S057,0.0,CF,Bacteria
+Klebsiella pneumoniae,S057,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S057,0.3872079860039106,CF,Bacteria
+Pseudomonas fluorescens,S057,0.0,CF,Bacteria
+Pseudomonas synxantha,S057,0.0,CF,Bacteria
+Staphylococcus hominis,S057,0.0,CF,Bacteria
+Streptococcus anginosus,S057,0.0,CF,Bacteria
+Haemophilus influenzae,S001,0.0,CF,Bacteria
+Klebsiella pneumoniae,S001,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S001,0.0,CF,Bacteria
+Pseudomonas fluorescens,S001,0.0,CF,Bacteria
+Pseudomonas synxantha,S001,0.0,CF,Bacteria
+Staphylococcus hominis,S001,0.0,CF,Bacteria
+Streptococcus anginosus,S001,0.0,CF,Bacteria
+Haemophilus influenzae,S048,0.0,CF,Bacteria
+Klebsiella pneumoniae,S048,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S048,0.0,CF,Bacteria
+Pseudomonas fluorescens,S048,0.0,CF,Bacteria
+Pseudomonas synxantha,S048,0.0,CF,Bacteria
+Staphylococcus hominis,S048,0.0,CF,Bacteria
+Streptococcus anginosus,S048,0.0,CF,Bacteria
+Haemophilus influenzae,S006,0.0,CF,Bacteria
+Klebsiella pneumoniae,S006,0.0,CF,Bacteria
+Pseudomonas aeruginosa,S006,0.0,CF,Bacteria
+Pseudomonas fluorescens,S006,0.0,CF,Bacteria
+Pseudomonas synxantha,S006,0.0,CF,Bacteria
+Staphylococcus hominis,S006,0.0,CF,Bacteria
+Streptococcus anginosus,S006,0.0,CF,Bacteria
+Cytomegalovirus humanbeta5,S064,0.0,CF,Viruses
+Hepacivirus hominis,S064,0.0,CF,Viruses
+Human betaherpesvirus 6,S064,0.0,CF,Viruses
+Human coronavirus 229E,S064,0.0,CF,Viruses
+Rhinovirus A,S064,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S072,0.0,CF,Viruses
+Hepacivirus hominis,S072,0.0,CF,Viruses
+Human betaherpesvirus 6,S072,0.0,CF,Viruses
+Human coronavirus 229E,S072,0.0,CF,Viruses
+Rhinovirus A,S072,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S037,0.0,CF,Viruses
+Hepacivirus hominis,S037,0.0,CF,Viruses
+Human betaherpesvirus 6,S037,0.0,CF,Viruses
+Human coronavirus 229E,S037,0.0,CF,Viruses
+Rhinovirus A,S037,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S069,0.0,CF,Viruses
+Hepacivirus hominis,S069,0.0,CF,Viruses
+Human betaherpesvirus 6,S069,0.0,CF,Viruses
+Human coronavirus 229E,S069,0.0,CF,Viruses
+Rhinovirus A,S069,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S004,0.0,CF,Viruses
+Hepacivirus hominis,S004,0.0,CF,Viruses
+Human betaherpesvirus 6,S004,0.0,CF,Viruses
+Human coronavirus 229E,S004,0.0,CF,Viruses
+Rhinovirus A,S004,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S007,0.0,CF,Viruses
+Hepacivirus hominis,S007,0.0,CF,Viruses
+Human betaherpesvirus 6,S007,0.0,CF,Viruses
+Human coronavirus 229E,S007,0.0,CF,Viruses
+Rhinovirus A,S007,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S017,0.0,CF,Viruses
+Hepacivirus hominis,S017,0.0,CF,Viruses
+Human betaherpesvirus 6,S017,0.0,CF,Viruses
+Human coronavirus 229E,S017,0.0,CF,Viruses
+Rhinovirus A,S017,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S083,0.0,CF,Viruses
+Hepacivirus hominis,S083,0.0,CF,Viruses
+Human betaherpesvirus 6,S083,0.0,CF,Viruses
+Human coronavirus 229E,S083,0.0,CF,Viruses
+Rhinovirus A,S083,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S071,0.0,CF,Viruses
+Hepacivirus hominis,S071,0.0,CF,Viruses
+Human betaherpesvirus 6,S071,0.0,CF,Viruses
+Human coronavirus 229E,S071,0.0,CF,Viruses
+Rhinovirus A,S071,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S005,0.0,CF,Viruses
+Hepacivirus hominis,S005,0.0,CF,Viruses
+Human betaherpesvirus 6,S005,0.0,CF,Viruses
+Human coronavirus 229E,S005,0.0,CF,Viruses
+Rhinovirus A,S005,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S030,0.0,CF,Viruses
+Hepacivirus hominis,S030,0.0,CF,Viruses
+Human betaherpesvirus 6,S030,0.0,CF,Viruses
+Human coronavirus 229E,S030,0.0,CF,Viruses
+Rhinovirus A,S030,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S068,0.0,CF,Viruses
+Hepacivirus hominis,S068,0.0,CF,Viruses
+Human betaherpesvirus 6,S068,0.0,CF,Viruses
+Human coronavirus 229E,S068,0.0,CF,Viruses
+Rhinovirus A,S068,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S020,0.0,CF,Viruses
+Hepacivirus hominis,S020,0.0,CF,Viruses
+Human betaherpesvirus 6,S020,0.0,CF,Viruses
+Human coronavirus 229E,S020,0.0,CF,Viruses
+Rhinovirus A,S020,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S049,0.0,CF,Viruses
+Hepacivirus hominis,S049,0.0,CF,Viruses
+Human betaherpesvirus 6,S049,0.0,CF,Viruses
+Human coronavirus 229E,S049,0.0,CF,Viruses
+Rhinovirus A,S049,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S054,0.0,CF,Viruses
+Hepacivirus hominis,S054,0.0,CF,Viruses
+Human betaherpesvirus 6,S054,0.0,CF,Viruses
+Human coronavirus 229E,S054,0.0,CF,Viruses
+Rhinovirus A,S054,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S043,53.70538088885368,CF,Viruses
+Hepacivirus hominis,S043,0.0,CF,Viruses
+Human betaherpesvirus 6,S043,0.0,CF,Viruses
+Human coronavirus 229E,S043,0.0,CF,Viruses
+Rhinovirus A,S043,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S057,0.0,CF,Viruses
+Hepacivirus hominis,S057,0.1389317690645261,CF,Viruses
+Human betaherpesvirus 6,S057,0.0,CF,Viruses
+Human coronavirus 229E,S057,0.0,CF,Viruses
+Rhinovirus A,S057,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S001,0.0,CF,Viruses
+Hepacivirus hominis,S001,0.0,CF,Viruses
+Human betaherpesvirus 6,S001,0.0,CF,Viruses
+Human coronavirus 229E,S001,0.0,CF,Viruses
+Rhinovirus A,S001,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S048,0.0,CF,Viruses
+Hepacivirus hominis,S048,0.0,CF,Viruses
+Human betaherpesvirus 6,S048,0.0,CF,Viruses
+Human coronavirus 229E,S048,0.0,CF,Viruses
+Rhinovirus A,S048,0.0,CF,Viruses
+Cytomegalovirus humanbeta5,S006,0.0,CF,Viruses
+Hepacivirus hominis,S006,0.0,CF,Viruses
+Human betaherpesvirus 6,S006,0.0,CF,Viruses
+Human coronavirus 229E,S006,0.0,CF,Viruses
+Rhinovirus A,S006,0.0,CF,Viruses
+Aspergillus niger,S064,0.0,CF,Fungi
+Malassezia restricta,S064,0.0820657008151756,CF,Fungi
+Pneumocystis jirovecii,S064,0.0,CF,Fungi
+Aspergillus niger,S072,0.0,CF,Fungi
+Malassezia restricta,S072,0.0,CF,Fungi
+Pneumocystis jirovecii,S072,0.0,CF,Fungi
+Aspergillus niger,S037,0.0,CF,Fungi
+Malassezia restricta,S037,0.0,CF,Fungi
+Pneumocystis jirovecii,S037,0.0,CF,Fungi
+Aspergillus niger,S069,0.0,CF,Fungi
+Malassezia restricta,S069,0.0,CF,Fungi
+Pneumocystis jirovecii,S069,0.0,CF,Fungi
+Aspergillus niger,S004,0.0,CF,Fungi
+Malassezia restricta,S004,0.0,CF,Fungi
+Pneumocystis jirovecii,S004,0.0,CF,Fungi
+Aspergillus niger,S007,0.0,CF,Fungi
+Malassezia restricta,S007,0.0,CF,Fungi
+Pneumocystis jirovecii,S007,0.0,CF,Fungi
+Aspergillus niger,S017,0.0,CF,Fungi
+Malassezia restricta,S017,0.0,CF,Fungi
+Pneumocystis jirovecii,S017,0.0,CF,Fungi
+Aspergillus niger,S083,0.0,CF,Fungi
+Malassezia restricta,S083,0.0,CF,Fungi
+Pneumocystis jirovecii,S083,0.0,CF,Fungi
+Aspergillus niger,S071,0.0,CF,Fungi
+Malassezia restricta,S071,0.0,CF,Fungi
+Pneumocystis jirovecii,S071,0.0,CF,Fungi
+Aspergillus niger,S005,0.0,CF,Fungi
+Malassezia restricta,S005,0.0,CF,Fungi
+Pneumocystis jirovecii,S005,0.0,CF,Fungi
+Aspergillus niger,S030,0.0,CF,Fungi
+Malassezia restricta,S030,0.0,CF,Fungi
+Pneumocystis jirovecii,S030,0.0,CF,Fungi
+Aspergillus niger,S068,0.0,CF,Fungi
+Malassezia restricta,S068,0.0,CF,Fungi
+Pneumocystis jirovecii,S068,0.0,CF,Fungi
+Aspergillus niger,S020,0.0,CF,Fungi
+Malassezia restricta,S020,0.0,CF,Fungi
+Pneumocystis jirovecii,S020,0.0,CF,Fungi
+Aspergillus niger,S049,0.105839078332485,CF,Fungi
+Malassezia restricta,S049,0.0,CF,Fungi
+Pneumocystis jirovecii,S049,0.0,CF,Fungi
+Aspergillus niger,S054,0.0,CF,Fungi
+Malassezia restricta,S054,0.0,CF,Fungi
+Pneumocystis jirovecii,S054,0.0,CF,Fungi
+Aspergillus niger,S043,0.0,CF,Fungi
+Malassezia restricta,S043,0.0,CF,Fungi
+Pneumocystis jirovecii,S043,0.0,CF,Fungi
+Aspergillus niger,S057,0.0,CF,Fungi
+Malassezia restricta,S057,0.0,CF,Fungi
+Pneumocystis jirovecii,S057,0.0,CF,Fungi
+Aspergillus niger,S001,0.0,CF,Fungi
+Malassezia restricta,S001,0.0,CF,Fungi
+Pneumocystis jirovecii,S001,0.0,CF,Fungi
+Aspergillus niger,S048,0.0,CF,Fungi
+Malassezia restricta,S048,0.0,CF,Fungi
+Pneumocystis jirovecii,S048,0.0,CF,Fungi
+Aspergillus niger,S006,0.0,CF,Fungi
+Malassezia restricta,S006,0.0,CF,Fungi
+Pneumocystis jirovecii,S006,0.0,CF,Fungi
